@@ -1,0 +1,18 @@
+{
+  "name": "AEQUA — 一人一國",
+  "short_name": "AEQUA",
+  "description": "每人擁有 17,874 m² 永久主權領土的 3D 沙盒國家經營、AI 自治與安心國際旅遊模擬遊戲",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F1EA",
+  "theme_color": "#21382E",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
